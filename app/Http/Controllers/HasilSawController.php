@@ -119,6 +119,9 @@ class HasilSawController extends Controller
  
         // Bobot dinormalkan, jadi aman walau diinput 0.30 atau 30 (persen)
         $totalBobot = (float) $kriteria->sum('bobot');
+        #100
+
+        #20/100 
         $bobot = $kriteria->mapWithKeys(fn ($k) => [
             $k->id => $totalBobot > 0 ? (float) $k->bobot / $totalBobot : 0,
         ]);
@@ -132,7 +135,7 @@ class HasilSawController extends Controller
             ->get()
             ->groupBy('alternatif_id');
  
-        // Hanya alternatif Terverifikasi dengan penilaian lengkap di semua kriteria
+        // Hanya alternatif Terverifikasi dengan penilaian lengkap di semua kriteria # Memilih warga yang berhak ikut dihitung
         $alternatif = Alternatif::where('status', 'Terverifikasi')
             ->whereIn('id', $penilaian->keys())
             ->orderBy('kode')
@@ -177,10 +180,10 @@ class HasilSawController extends Controller
  
                 if ($k->sifat === 'benefit') {
                     $max = $minmax[$k->id]['max'];
-                    $r = $max > 0 ? $x / $max : 0;
+                    $r = $max > 0 ? $x / $max : 0; // rumus
                 } else { // cost
                     $min = $minmax[$k->id]['min'];
-                    $r = $x > 0 ? $min / $x : 0;
+                    $r = $x > 0 ? $min / $x : 0; // rumus
                 }
  
                 $normalisasi[$alt->id][$k->id] = $r;

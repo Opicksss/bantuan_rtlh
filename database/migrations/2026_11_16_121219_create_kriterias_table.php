@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('kriterias', function (Blueprint $table) {
             $table->id();
-             $table->string('kode')->unique();
+            $table->string('kode')->unique();
             $table->string('nama');
             $table->enum('sifat', ['benefit', 'cost']);
             $table->decimal('bobot', 5, 2); 

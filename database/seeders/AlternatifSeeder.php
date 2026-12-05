@@ -9,7 +9,8 @@ class AlternatifSeeder extends Seeder
 {
     public function run(): void
     {
-        // Urutan dan kode disamakan dengan Tabel 3.4 Nilai Alternatif
+        // 30 warga usulan RTLH Desa Gedungan (Skripsi Tabel 3.1).
+        // NIK, alamat, dan nomor HP adalah DATA CONTOH, ganti dengan data asli bila ada.
         $nama = [
             'A1'  => 'Suhaini',
             'A2'  => 'Suratun',
@@ -21,6 +22,26 @@ class AlternatifSeeder extends Seeder
             'A8'  => 'Hariani',
             'A9'  => 'Rukaiyah',
             'A10' => 'Slamet',
+            'A11' => 'Mastuki',
+            'A12' => 'Ersyat',
+            'A13' => 'Windayani',
+            'A14' => 'Siti Amna',
+            'A15' => 'Mattahi',
+            'A16' => 'Juha',
+            'A17' => 'Amir Hasan',
+            'A18' => 'Fathorrahman',
+            'A19' => 'Samsyuri',
+            'A20' => 'Ahmad Hadi',
+            'A21' => 'Musarrap',
+            'A22' => 'Suwarni',
+            'A23' => 'Sa’ih',
+            'A24' => 'Hariri',
+            'A25' => 'Siddiq',
+            'A26' => 'Haryono',
+            'A27' => 'Kusmiyati',
+            'A28' => 'Elvi Suqaesih',
+            'A29' => 'Sunarmi',
+            'A30' => 'Subiya',
         ];
 
         $dusun = ['Barat', 'Timur', 'Selatan', 'Utara', 'Tengah'];

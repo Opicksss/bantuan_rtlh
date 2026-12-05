@@ -12,7 +12,7 @@ class SubKriteriaController extends Controller
     {
         $subKriteria = SubKriteria::where('kriteria_id', $id)->orderBy('created_at', 'asc')->get();
         $kriteria = Kriteria::findOrFail($id);
-        return view('subKriteria.subKriteria', compact('subKriteria', 'kriteria'));
+        return view('subkriteria.subkriteria', compact('subKriteria', 'kriteria'));
     }
 
     public function store(Request $request)
